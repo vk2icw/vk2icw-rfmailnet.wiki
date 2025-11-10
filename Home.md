@@ -35,3 +35,11 @@ Each node runs a lightweight Python gateway that:
    ```bash
    git clone https://github.com/vk2icw/vk2icw-rfmailnet.git
 
+> 🟢 **Note for existing node operators:**  
+> If your RFMailNet gateway is already installed and running as a `systemd` service,  
+> simply update and restart it using:
+> ```bash
+> cd ~/vk2icw-rfmailnet
+> git pull
+> sudo systemctl restart rfmailnet-gateway
+> ```
