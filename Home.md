@@ -1,3 +1,6 @@
+Welcome to **RFMailNet** — a decentralised amateur-radio messaging gateway for HF, Net44, and IP-over-RF.
+This wiki provides setup guides for the Raspberry Pi node, VPS relay, and network architecture.
+
 <h1 align="center">🛰 RFMailNet Wiki</h1>
 <p align="center">
   <img src="https://github.com/vk2icw/vk2icw-rfmailnet/raw/main/assets/rfmailnet-banner.png" alt="RFMailNet Logo" width="600">
